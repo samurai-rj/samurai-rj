@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://dragon.discloud.dev"><img src="https://img.shields.io/badge/Dragon%20Cloud-site-ff4d1a?style=for-the-badge&logo=icloud&logoColor=white" alt="Dragon Cloud"></a>
-  <a href="https://github.com/paulonetooo771/StreamDeck-bySamurai"><img src="https://img.shields.io/badge/StreamDeck-projeto-3ddc84?style=for-the-badge&logo=github&logoColor=white" alt="StreamDeck"></a>
+  <a href="https://github.com/samurai-rj/StreamDeck-bySamurai"><img src="https://img.shields.io/badge/StreamDeck-projeto-3ddc84?style=for-the-badge&logo=github&logoColor=white" alt="StreamDeck"></a>
 </p>
 
 ---
@@ -16,7 +16,7 @@
 | | Projeto | O que é |
 |---|---|---|
 | 🐉 | **[Dragon Cloud](https://dragon.discloud.dev)** | Bots de Discord sob medida para facções e comunidades: registro de membros, verificação automática, metas, relatórios, cargos automáticos, painel de gestão e logs. Também faço sites e sistemas. |
-| 🎛️ | **[StreamDeck-bySamurai](https://github.com/paulonetooo771/StreamDeck-bySamurai)** | Transforma um celular Android velho num console de controle do PC: mixer de volume por programa, efeitos sonoros no Discord e no jogo, efeitos de voz ao vivo, monitor de CPU/GPU/FPS e o Discord espelhado na tela do celular. |
+| 🎛️ | **[StreamDeck-bySamurai](https://github.com/samurai-rj/StreamDeck-bySamurai)** | Transforma um celular Android velho num console de controle do PC: mixer de volume por programa, efeitos sonoros no Discord e no jogo, efeitos de voz ao vivo, monitor de CPU/GPU/FPS e o Discord espelhado na tela do celular. |
 
 ---
 
@@ -45,5 +45,5 @@ Jogo **GTA RP (FiveM)**, Diablo IV, Rainbow Six Siege e o que mais aparecer na S
 Projeto sob medida (bot, site ou sistema)? Fale comigo pelo **[site da Dragon Cloud](https://dragon.discloud.dev)**.
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=paulonetooo771&color=ff4d1a&style=flat-square&label=visitas" alt="visitas">
+  <img src="https://komarev.com/ghpvc/?username=samurai-rj&color=ff4d1a&style=flat-square&label=visitas" alt="visitas">
 </p>
