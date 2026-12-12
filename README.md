@@ -7,6 +7,7 @@
 <p align="center">
   <a href="https://dragon.discloud.dev"><img src="https://img.shields.io/badge/Dragon%20Cloud-site-ff4d1a?style=for-the-badge&logo=icloud&logoColor=white" alt="Dragon Cloud"></a>
   <a href="https://github.com/samurai-rj/StreamDeck-bySamurai"><img src="https://img.shields.io/badge/StreamDeck-projeto-3ddc84?style=for-the-badge&logo=github&logoColor=white" alt="StreamDeck"></a>
+  <a href="https://github.com/samurai-rj/Katana"><img src="https://img.shields.io/github/v/release/samurai-rj/Katana?style=for-the-badge&logo=github&logoColor=white&label=Katana&color=e5322d" alt="Katana"></a>
 </p>
 
 ---
@@ -16,6 +17,7 @@
 | | Projeto | O que é |
 |---|---|---|
 | 🐉 | **[Dragon Cloud](https://dragon.discloud.dev)** | Bots de Discord sob medida para facções e comunidades: registro de membros, verificação automática, metas, relatórios, cargos automáticos, painel de gestão e logs. Também faço sites e sistemas. |
+| 🗡️ | **[Katana](https://github.com/samurai-rj/Katana)** | Kit gratuito para quem joga e faz call no PC, tudo num app só, perto do relógio. **Clipes**: um atalho salva os últimos segundos do jogo em vídeo, com o som do jogo, do Discord e da sua voz em faixas separadas, além de biblioteca e editor para cortar e tirar faixas. **Microfone Limpo** tira o barulho de fundo para o Discord e os jogos. **Replay de Áudio** salva o que acabou de tocar em MP3, e os **Perfis de Áudio** trocam fone, caixa e microfone num clique. Em português, sem conta e nada sai do PC. |
 | 🎛️ | **[StreamDeck-bySamurai](https://github.com/samurai-rj/StreamDeck-bySamurai)** | Transforma um celular Android velho num console de controle do PC: mixer de volume por programa, efeitos sonoros no Discord e no jogo, efeitos de voz ao vivo, monitor de CPU/GPU/FPS e o Discord espelhado na tela do celular. |
 
 ---
